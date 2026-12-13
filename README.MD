@@ -26,7 +26,8 @@ It reduces time spent writing and maintaining the same code for different platfo
 🗄 [Compose Material 3 Gallery](https://terrakok.github.io/compose-material-3-gallery/)  
 🎨 [Material Theme Builder](https://materialkolor.com)  
 📚 [Kotlin Multiplatform by Tutorials](https://www.kodeco.com/books/kotlin-multiplatform-by-tutorials)  
-📚 [Simplifying Application Development with Kotlin Multiplatform Mobile](https://www.amazon.com/Simplifying-Application-Development-Kotlin-Multiplatform/dp/1801812586)  
+📚 [Simplifying Application Development with Kotlin Multiplatform Mobile](https://www.amazon.com/Simplifying-Application-Development-Kotlin-Multiplatform/dp/1801812586)
+📝 [Kotlin Multiplatform for Game Dev: Worth It?](https://techstackgame.com/kotlin-multiplatform-game-dev-worth-it/) - A practical look at what KMP shares well across platforms (game logic, networking, save data) versus what it doesn't (rendering), and when to choose it over Flutter Flame.
 
 ## Contents
 <table>
