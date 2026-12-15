@@ -87,6 +87,10 @@ It reduces time spent writing and maintaining the same code for different platfo
 [![GitHub Repo stars](https://img.shields.io/github/stars/touchlab/SKIE?style=flat)](https://github.com/touchlab/SKIE)
 > A Swift-friendly API Generator for Kotlin Multiplatform.
 
+[RN2KMP](https://rn2kmp.dev/) Gradle plugin and binding generator
+[![GitHub Repo stars](https://img.shields.io/github/stars/rn2kmp/compiler?style=flat)](https://github.com/rn2kmp/compiler)
+> Generates bindings for Kotlin functions and Compose Multiplatform views to migrate existing React Native apps to Kotlin Multiplatform one screen at a time.
+
 [CompleteKotlin](https://github.com/LouisCAD/CompleteKotlin) gradle plugin 
 [![GitHub Repo stars](https://img.shields.io/github/stars/LouisCAD/CompleteKotlin?style=flat)](https://github.com/LouisCAD/CompleteKotlin)
 > Gradle Plugin to enable auto-completion and symbol resolution for all Kotlin/Native platforms.
