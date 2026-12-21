@@ -435,6 +435,11 @@ Bluetooth in general has the same functionality for all platforms, e.g. connect 
 > Evas is a library providing  
 > **Events:** A performant, scalable and most importantly scoped Event-Channel integrated with coroutines. **States:** A pragmatic state container.
 
+[Actron](https://github.com/roman-n1/actron) - MVI with typed state machines
+[![GitHub Repo stars](https://img.shields.io/github/stars/roman-n1/actron?style=flat)](https://github.com/roman-n1/actron)
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.roman-n1/actron-statechart)](https://central.sonatype.com/artifact/io.github.roman-n1/actron-statechart)
+> Actron turns Kotlin state machine definitions into diagrams and lets you replay recorded screen transitions in a Compose inspector.
+
 [MVI Kotlin](https://github.com/arkivanov/MVIKotlin) - MVI framework
 [![GitHub Repo stars](https://img.shields.io/github/stars/arkivanov/MVIKotlin?style=flat)](https://github.com/arkivanov/MVIKotlin)
 [![Maven Central](https://img.shields.io/maven-central/v/com.arkivanov.mvikotlin/mvikotlin)](https://central.sonatype.com/artifact/com.arkivanov.mvikotlin/mvikotlin)
