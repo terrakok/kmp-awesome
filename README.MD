@@ -1170,6 +1170,11 @@ your Compose apps.
 [![Maven Central](https://img.shields.io/maven-central/v/dev.chrisbanes.haze/haze)](https://search.maven.org/search?q=g:dev.chrisbanes.haze)
 > Compose Multiplatform visual effects (blur and more)
 
+[LiquidGlass](https://github.com/shayann07/liquidglass) - Apple's Liquid Glass for Android, desktop and web
+[![GitHub Repo stars](https://img.shields.io/github/stars/shayann07/liquidglass?style=flat)](https://github.com/shayann07/liquidglass)
+[![Maven Central](https://img.shields.io/maven-central/v/dev.shayxo.liquidglass/liquidglass)](https://search.maven.org/search?q=g:dev.shayxo.liquidglass)
+> Real glass for Compose Multiplatform that bends what is behind it, measured from an iPhone
+
 [Multiplatform Markdown Renderer](https://github.com/mikepenz/multiplatform-markdown-renderer) - Markdown renderer for Compose Multiplatform
 [![GitHub Repo stars](https://img.shields.io/github/stars/mikepenz/multiplatform-markdown-renderer?style=flat)](https://github.com/mikepenz/multiplatform-markdown-renderer)
 [![Maven Central](https://img.shields.io/maven-central/v/com.mikepenz/multiplatform-markdown-renderer)](https://central.sonatype.com/artifact/com.mikepenz/multiplatform-markdown-renderer)
